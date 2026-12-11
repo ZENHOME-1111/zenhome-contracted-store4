@@ -1,0 +1,2 @@
+const localDemo={revision:'pages',records:portalData,updatedAt:''};
+const localBridge={script:{get run(){let ok,fail;return {withSuccessHandler(fn){ok=fn;return this},withFailureHandler(fn){fail=fn;return this},getPortalState(){setTimeout(()=>ok(JSON.parse(JSON.stringify(localDemo))),0)},publishPortal(rev,records){setTimeout(()=>fail(new Error("員工網站為唯讀")),0)}}}}};
